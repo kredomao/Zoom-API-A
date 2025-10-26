@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# 環境変数
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ログ
+*.log
+
+# テスト
+.pytest_cache/
+.coverage
+htmlcov/
+
+# データベースと機密情報
+instance/
+service_account.json
+*.db
+*.db-journal
+
+# 必ず無視する重要なファイル
+.env
+.env.local
+.env.*.local
+service_account*.json
+!service_account.example.json
+
+# テストファイル（必要に応じて保持）
+test_*.py
+*_test.py
+

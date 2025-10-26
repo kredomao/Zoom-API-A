@@ -1,0 +1,37 @@
+# Google Calendar + Zoom + Slack 自動連携システム 環境変数設定
+# このファイルを .env として保存し、実際の値を設定してください
+
+# ==================== Zoom API 設定 ====================
+# Zoom Server-to-Server OAuth アプリの認証情報
+ZOOM_CLIENT_ID=your_zoom_client_id_here
+ZOOM_CLIENT_SECRET=your_zoom_client_secret_here
+ZOOM_ACCOUNT_ID=your_zoom_account_id_here
+ZOOM_USER_ID=me
+# 注意: ZOOM_USER_ID は通常 "me" でOK（アプリの所有者）
+
+# ==================== Google Calendar API 設定 ====================
+# サービスアカウント JSON ファイルのパス（相対パスまたは絶対パス）
+GOOGLE_SERVICE_ACCOUNT_JSON=service_account.json
+# 監視する Google カレンダーの ID（通常はメールアドレス形式）
+GOOGLE_CALENDAR_ID=your_email@gmail.com
+
+# ==================== Slack 通知設定 ====================
+# Slack Incoming Webhook URL
+SLACK_WEBHOOK_URL=https://hooks.slack.com/services/YOUR/SLACK/WEBHOOK_URL
+# 例: SLACK_WEBHOOK_URL=https://hooks.slack.com/services/T00000000/B00000000/XXXXXXXXXXXXXXXXXXXXXXXX
+
+# ==================== システム設定 ====================
+# データベース URL（SQLite を使用）
+DATABASE_URL=sqlite:///zoom_sync.db
+# カレンダーポーリング間隔（秒）
+POLL_INTERVAL_SECONDS=60
+# Flask サーバーポート
+PORT=5000
+
+# ==================== 設定手順 ====================
+# 1. このファイルを .env として保存
+# 2. 上記の各値を実際の値に置き換え
+# 3. Google Cloud Console でサービスアカウントを作成し、service_account.json をダウンロード
+# 4. Google カレンダーをサービスアカウントと共有（編集権限を付与）
+# 5. Slack で Incoming Webhook を作成し、URL を取得
+# 6. Zoom Server-to-Server OAuth アプリを作成し、認証情報を取得
